@@ -1,0 +1,95 @@
+html, body {
+	height: 150vh;
+	margin: 0;
+	padding: 0;
+}	
+
+table{
+	table-layout: flex;
+	padding: 10px;
+	margin: 10px;
+}
+h1{
+	font-family: ANIMALS;
+	font-size: 50px;
+	color:indianred ;
+	text-align: center;
+}
+
+body{
+	background-color:lightpink ;
+}
+
+p{
+	font-family: sans-serif;
+	color: hotpink;
+	font-size: 20px;
+	text-align: center;
+}
+ul{
+	display: inline-flex;
+	column-gap: 50px;
+	list-style: none;
+	margin: 2;
+	padding: 2;
+	align-content: right;
+}
+ul li{
+	font-family: serif;
+	font-size: 40px;
+	font-style: hold;
+	color: skyblue;
+	align-content: center;
+}
+
+nav{
+	display: flex;
+	justify-content: center;
+	column-gap: 20px;
+	list-style-type: none;
+	padding: 0;
+}
+
+nav a{
+	text-decoration: none;
+	color: aliceblue;
+	font-family: serif;
+	font-size: 18px;
+	padding: 5px;
+	position: relative;
+	transition: color 0.3s ease;
+}
+
+img-container {
+	display: flex;
+	justify-conten: center;
+	margin: 20px 0;
+}
+.img-container img{
+	width: 200px;
+	height: 200px;
+	border-radius: 10px;
+}
+
+	footer {
+	text-align: center;
+	margin-top: 20px;
+	padding: 10px;
+	color: deeppink;
+	font-size: 14px;
+}
+
+.fasilitas {
+	margin: 0 auto;
+	border-collapse: border-collapsetext-align: center;
+}
+
+.fasilitas td {
+	padding: 10px;
+}
+
+.fasilitas td img {
+	display: block;
+	margin: 0 auto;
+	border-radius: 8px;
+}
